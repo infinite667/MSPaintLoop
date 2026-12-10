@@ -458,8 +458,6 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 
 **Developed by Murat Mehmeti | infinite667**
 
-*Understanding disruption to strengthen resilience.*
-
 ![Security](https://img.shields.io/badge/Security-Research-darkred?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Windows-Security-black?style=for-the-badge)
 
