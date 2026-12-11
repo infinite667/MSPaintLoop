@@ -1,19 +1,58 @@
-# 🎨 PaintLoop — Persistent Microsoft Paint DoS Research
+# PaintLoop — Persistent Microsoft Paint DoS Research
 
 <div align="center">
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE.svg?logo=powershell)](https://github.com/PowerShell/PowerShell)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg?logo=windows)](https://www.microsoft.com/windows)
-![Target](https://img.shields.io/badge/Target-Microsoft%20Paint-blue.svg)
-![Type](https://img.shields.io/badge/Type-Denial%20of%20Service-red.svg)
-![Persistence](https://img.shields.io/badge/Persistence-System%20Wide-darkred.svg)
-![Privileges](https://img.shields.io/badge/Privileges-Administrator-orange.svg)
-![Status](https://img.shields.io/badge/Status-Experimental-yellow.svg)
-[![Author](https://img.shields.io/badge/Author-infinite667-black.svg?logo=github)](https://github.com/infinite667)
+![Language: PowerShell](https://img.shields.io/badge/Language-PowerShell-5391FE?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Security Research](https://img.shields.io/badge/Project-Security%20Research-5B6CFF?style=flat-square)
 
-*Independent Windows security research investigating persistent application denial of service, process execution manipulation and machine-wide application availability.*
+*A Windows research project examining Microsoft Paint availability and application-execution configuration.*
 
-**Developed by Murat Mehmeti — infinite667**
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Security Details](#security-details)
+- [Technical Architecture](#technical-architecture)
+  - [Windows Process Execution](#windows-process-execution)
+  - [Image File Execution Options (IFEO)](#image-file-execution-options-ifeo)
+  - [Background Process Monitoring](#background-process-monitoring)
+  - [Windows Task Scheduler](#windows-task-scheduler)
+  - [Image Processing](#image-processing)
+  - [Architecture Overview](#architecture-overview)
+- [Features](#features)
+  - [Security Research](#security-research)
+  - [Implementation](#implementation)
+  - [Defensive Research](#defensive-research)
+- [Research Components](#research-components)
+  - [01 — PowerShell Research Implementation](#01-powershell-research-implementation)
+  - [02 — Image Sample](#02-image-sample)
+  - [03 — Background Watcher](#03-background-watcher)
+- [Research Environment](#research-environment)
+  - [Laboratory Requirements](#laboratory-requirements)
+- [Research Observations](#research-observations)
+  - [Persistence Analysis](#persistence-analysis)
+- [Security Impact](#security-impact)
+  - [CIA Triad](#cia-triad)
+  - [Enterprise Security Implications](#enterprise-security-implications)
+- [Limitations](#limitations)
+- [Detection and Monitoring](#detection-and-monitoring)
+  - [Potential Indicators of Compromise](#potential-indicators-of-compromise)
+  - [Research-Specific Indicators](#research-specific-indicators)
+  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
+- [Mitigation and Recovery](#mitigation-and-recovery)
+  - [Preventive Measures](#preventive-measures)
+  - [Recovery](#recovery)
+  - [Official Resources](#official-resources)
+- [Researcher](#researcher)
+  - [Murat Mehmeti](#murat-mehmeti)
+  - [Research Interests](#research-interests)
+- [Responsible Disclosure](#responsible-disclosure)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
 
 ---
 
@@ -21,28 +60,8 @@
 
 </div>
 
----
 
-## 📖 Table of Contents
-
-- [Overview](#-overview)
-- [Security Details](#-security-details)
-- [Technical Architecture](#-technical-architecture)
-- [Features](#-features)
-- [Research Components](#-research-components)
-- [Research Environment](#-research-environment)
-- [Research Observations](#-research-observations)
-- [Security Impact](#-security-impact)
-- [Limitations](#-limitations)
-- [Detection and Monitoring](#-detection-and-monitoring)
-- [Mitigation and Recovery](#-mitigation-and-recovery)
-- [Researcher](#-researcher)
-- [Responsible Disclosure](#-responsible-disclosure)
-- [Disclaimer](#-disclaimer)
-
----
-
-## 🚀 Overview
+## Overview
 
 **PaintLoop** is a PowerShell-based Windows security research project investigating persistent denial-of-service behavior affecting Microsoft Paint.
 
@@ -56,7 +75,7 @@ The project also investigates an associated image-based crash scenario involving
 
 ---
 
-## 🔍 Security Details
+## Security Details
 
 | Property | Description |
 |---|---|
@@ -82,7 +101,7 @@ The implementation investigates the security implications of privileged applicat
 
 ---
 
-## ⚙️ Technical Architecture
+## Technical Architecture
 
 PaintLoop examines several security-sensitive components of the Windows operating system.
 
@@ -130,9 +149,9 @@ Further independent testing is required to determine whether the image itself ca
 
 ---
 
-## ✨ Features
+## Features
 
-### 🔬 Security Research
+### Security Research
 
 - Persistent application availability research.
 - Machine-wide application disruption assessment.
@@ -142,7 +161,7 @@ Further independent testing is required to determine whether the image itself ca
 - Application configuration integrity assessment.
 - Image-processing security investigation.
 
-### 🧰 Implementation
+### Implementation
 
 - PowerShell-based implementation.
 - Administrative privilege validation.
@@ -153,7 +172,7 @@ Further independent testing is required to determine whether the image itself ca
 - Color-coded terminal messages.
 - Native Windows functionality.
 
-### 🛡️ Defensive Research
+### Defensive Research
 
 - Windows Registry monitoring.
 - Scheduled task inspection.
@@ -164,7 +183,7 @@ Further independent testing is required to determine whether the image itself ca
 
 ---
 
-## 📦 Research Components
+## Research Components
 
 ### 01 — PowerShell Research Implementation
 
@@ -188,7 +207,7 @@ Its purpose within the research is to investigate continuous application disrupt
 
 ---
 
-## 🖥️ Research Environment
+## Research Environment
 
 | Component | Configuration |
 |---|---|
@@ -216,7 +235,7 @@ The implementation is not intended for deployment on production workstations or 
 
 ---
 
-## 📊 Research Observations
+## Research Observations
 
 The following behaviors form the basis of the reported research observations.
 
@@ -243,7 +262,7 @@ It is not established as an inherent characteristic of the JPEG sample.
 
 ---
 
-## 💀 Security Impact
+## Security Impact
 
 The demonstrated configuration could potentially result in:
 
@@ -274,7 +293,7 @@ The research highlights the importance of monitoring privileged configuration ch
 
 ---
 
-## 🚧 Limitations
+## Limitations
 
 The following limitations should be considered when interpreting the research:
 
@@ -294,7 +313,7 @@ A separate, minimal reproduction is required to establish whether Microsoft Pain
 
 ---
 
-## 🛡️ Detection and Monitoring
+## Detection and Monitoring
 
 Security teams should monitor unexpected application failures, privileged PowerShell activity and unauthorized changes to Windows execution settings.
 
@@ -337,7 +356,7 @@ These indicators are associated with this specific research implementation and s
 
 ---
 
-## 🔐 Mitigation and Recovery
+## Mitigation and Recovery
 
 Organizations should implement appropriate controls to prevent unauthorized changes to privileged Windows configuration.
 
@@ -390,7 +409,7 @@ A virtual machine snapshot should be used where restoration of the original conf
 
 ---
 
-## 👨‍💻 Researcher
+## Researcher
 
 <div align="center">
 
@@ -419,7 +438,7 @@ PaintLoop is an independent Windows security research project developed by Murat
 
 ---
 
-## 📢 Responsible Disclosure
+## Responsible Disclosure
 
 This project documents experimental security research involving Microsoft Paint and Windows operating system functionality.
 
@@ -431,7 +450,7 @@ Operational deployment instructions for persistent application disruption are in
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is intended strictly for:
 
@@ -452,7 +471,6 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 
 <div align="center">
 
-# 🎨 PAINTLOOP
 
 **Availability. Persistence. Security.**
 
@@ -466,3 +484,7 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 ⭐ Star this repository if you find the research useful.
 
 </div>
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
