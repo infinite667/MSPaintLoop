@@ -17,49 +17,25 @@
 - [Overview](#overview)
 - [Security Details](#security-details)
 - [Technical Architecture](#technical-architecture)
-  - [Windows Process Execution](#windows-process-execution)
-  - [Image File Execution Options (IFEO)](#image-file-execution-options-ifeo)
-  - [Background Process Monitoring](#background-process-monitoring)
-  - [Windows Task Scheduler](#windows-task-scheduler)
-  - [Image Processing](#image-processing)
-  - [Architecture Overview](#architecture-overview)
 - [Features](#features)
-  - [Security Research](#security-research)
-  - [Implementation](#implementation)
-  - [Defensive Research](#defensive-research)
 - [Research Components](#research-components)
-  - [01 — PowerShell Research Implementation](#01-powershell-research-implementation)
-  - [02 — Image Sample](#02-image-sample)
-  - [03 — Background Watcher](#03-background-watcher)
 - [Research Environment](#research-environment)
-  - [Laboratory Requirements](#laboratory-requirements)
 - [Research Observations](#research-observations)
-  - [Persistence Analysis](#persistence-analysis)
 - [Security Impact](#security-impact)
-  - [CIA Triad](#cia-triad)
-  - [Enterprise Security Implications](#enterprise-security-implications)
 - [Limitations](#limitations)
 - [Detection and Monitoring](#detection-and-monitoring)
-  - [Potential Indicators of Compromise](#potential-indicators-of-compromise)
-  - [Research-Specific Indicators](#research-specific-indicators)
-  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
 - [Mitigation and Recovery](#mitigation-and-recovery)
-  - [Preventive Measures](#preventive-measures)
-  - [Recovery](#recovery)
-  - [Official Resources](#official-resources)
-- [Researcher](#researcher)
-  - [Murat Mehmeti](#murat-mehmeti)
-  - [Research Interests](#research-interests)
 - [Responsible Disclosure](#responsible-disclosure)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 **One application. Every user. Persistent disruption.**
 
 </div>
-
 
 ## Overview
 
@@ -409,35 +385,6 @@ A virtual machine snapshot should be used where restoration of the original conf
 
 ---
 
-## Researcher
-
-<div align="center">
-
-### Murat Mehmeti
-
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-</div>
-
-PaintLoop is an independent Windows security research project developed by Murat Mehmeti to investigate application availability, privileged operating system functionality and persistence mechanisms.
-
-### Research Interests
-
-- Vulnerability Research
-- Windows Internals
-- Endpoint Security
-- Application Security
-- Image Processing Security
-- Persistence Analysis
-- Penetration Testing
-- Threat Detection
-- Security Engineering
-- Defensive Security
-
----
-
 ## Responsible Disclosure
 
 This project documents experimental security research involving Microsoft Paint and Windows operating system functionality.
@@ -467,24 +414,33 @@ Unauthorized deployment, testing or interference with third-party systems is pro
 
 Users are responsible for obtaining explicit authorization and ensuring compliance with applicable laws and regulations.
 
----
+## Researcher
 
 <div align="center">
 
+### Murat Mehmeti
 
-**Availability. Persistence. Security.**
-
-**Developed by Murat Mehmeti | infinite667**
-
-![Security](https://img.shields.io/badge/Security-Research-darkred?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Windows-Security-black?style=for-the-badge)
-
-[![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=flat-square&logo=github)](https://github.com/infinite667)
-
-⭐ Star this repository if you find the research useful.
+**Cybersecurity Research | Penetration Testing | IT Security**
 
 </div>
 
-## Maintainer
+PaintLoop is an independent Windows security research project developed by Murat Mehmeti to investigate application availability, privileged operating system functionality and persistence mechanisms.
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+### Research Interests
+
+- Vulnerability Research
+- Windows Internals
+- Endpoint Security
+- Application Security
+- Image Processing Security
+- Persistence Analysis
+- Penetration Testing
+- Threat Detection
+- Security Engineering
+- Defensive Security
+
+---
+
+**Availability. Persistence. Security.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
