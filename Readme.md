@@ -420,30 +420,7 @@ Users are responsible for obtaining explicit authorization and ensuring complian
 
 ### Murat Mehmeti
 
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-</div>
-
-PaintLoop is an independent Windows security research project developed by Murat Mehmeti to investigate application availability, privileged operating system functionality and persistence mechanisms.
-
-### Research Interests
-
-- Vulnerability Research
-- Windows Internals
-- Endpoint Security
-- Application Security
-- Image Processing Security
-- Persistence Analysis
-- Penetration Testing
-- Threat Detection
-- Security Engineering
-- Defensive Security
-
----
-
-**Availability. Persistence. Security.**
-
-<div align="center">
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
