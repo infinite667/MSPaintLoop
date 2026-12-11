@@ -1,4 +1,4 @@
-# PaintLoop — Persistent Microsoft Paint DoS Research
+<h1 align="center">PaintLoop — Persistent Microsoft Paint DoS Research</h1>
 
 <div align="center">
 
